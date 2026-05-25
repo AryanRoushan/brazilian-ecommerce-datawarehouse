@@ -121,29 +121,17 @@ This project includes analytics queries for:
 
 ---
 
-## Screenshots
+## Dataset
 
-### Gold Layer Tables
+Dataset used:
+Brazilian E-Commerce Public Dataset by Olist
 
-(Add screenshot here later)
-
-### Fact Sales Preview
-
-(Add screenshot here later)
-
-### Revenue Analytics
-
-(Add screenshot here later)
-
----
+Kaggle Link:
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ## Future Improvements
 
 - Power BI Dashboard
-- Incremental ETL
-- Stored Procedures
-- Index Optimization
-- Cloud Deployment
 
 ---
 
